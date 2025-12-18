@@ -14,8 +14,8 @@ Before you begin, ensure you have the following installed:
 ## 📦 1. Dependencies Used
 The following packages are required for this project to function. They are already listed in the `package.json`, but for your awareness, they are:
 
-* [cite_start]**express**: The web framework used to create the REST API and handle routing[cite: 46, 68].
-* [cite_start]**mongoose**: The MongoDB object modeling tool used to create the Schema and interact with the database[cite: 46, 64].
+* **express**: The web framework used to create the REST API and handle routing[cite: 46, 68].
+* **mongoose**: The MongoDB object modeling tool used to create the Schema and interact with the database.
 * **cors**: Middleware that allows our React frontend (port 3000) to communicate with this backend (port 5500).
 * **nodemon** (Optional): A tool that automatically restarts the server when you save changes.
 
@@ -38,16 +38,16 @@ The following packages are required for this project to function. They are alrea
 ---
 
 ## 💾 3. Database Configuration (MongoDB Compass)
-The backend requires a local MongoDB instance. [cite_start]You must import the coursework dataset before the API will return any results[cite: 47, 49].
+The backend requires a local MongoDB instance. [cite_start]You must import the coursework dataset before the API will return any results.
 
 1.  **Connect**: Open MongoDB Compass and connect to `mongodb://127.0.0.1:27017`.
 2.  **Create Database**: 
     - **Database Name**: `FashionShop`
-    - [cite_start]**Collection Name**: `FashionShopData`[cite: 63].
+    - **Collection Name**: `FashionShopData`.
 3.  **Import CSV**: 
     - Click **Add Data** > **Import File**.
     - Select `fashion_Dataset.csv`.
-    - [cite_start]**Verify Fields**: Ensure `Units Sold`, `Returns`, `Revenue`, `Customer Rating`, `Stock Level`, and `Trend Score` are imported as **Numbers** [cite: 51-59, 73].
+    - **Verify Fields**: Ensure `Units Sold`, `Returns`, `Revenue`, `Customer Rating`, `Stock Level`, and `Trend Score` are imported as **Numbers** 
 
 ---
 
